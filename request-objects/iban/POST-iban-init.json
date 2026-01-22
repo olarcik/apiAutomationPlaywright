@@ -1,0 +1,17 @@
+{
+  "amount": 2.5,
+  "currency": "MDL",
+  "requisite": {
+    "id": "125936",
+    "type": "account"
+  },
+  "recipient": {
+     "name": "Best User",
+        "iban": "MD2345346346456346456456",
+        "taxId": "102560454545",
+        "isResident": true
+  },
+  "purpose": {
+    "type": "Donation"
+  }
+}

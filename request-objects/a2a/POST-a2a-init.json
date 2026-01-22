@@ -1,0 +1,12 @@
+{
+  "amount": 10,
+  "currency": 498,
+  "source": {
+    "type": "card",
+    "id": 45828
+  },
+  "destination": {
+    "type": "account",
+    "id": 126179
+  }
+}

@@ -1,0 +1,17 @@
+{
+  result: {
+    id: '6224d5cd-b943-4ee6-9a5f-edb60c97cca4',
+    source: { name: 'Cont current', number: '3155' },
+    destination: { name: 'NAME-IT S.R.L. ', iban: 'MD28EC000000222417162143' },
+    confirmation: {
+      processId: 'e8a8af61-f512-410a-beb4-68c33409daf3',
+      availableTypes: [Array]
+    },
+    amount: 2.5,
+    totalAmount: 2.5,
+    fee: 0,
+    currency: 'MDL',
+    needConfirmation: true
+  },
+  ok: true
+}
